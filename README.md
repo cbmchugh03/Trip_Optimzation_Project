@@ -227,10 +227,10 @@ goals.
 
 ------------------------------------------------------------------------
 
-*This project demonstrates how multi-objective optimization can be
-applied to real-world experience planning, balancing cost, enjoyment,
-and personal constraints in a structured and interpretable way.*
-
 ## Author
 
 - **Connor McHugh**
+
+*This project demonstrates how multi-objective optimization can be
+applied to real-world experience planning, balancing cost, enjoyment,
+and personal constraints in a structured and interpretable way.*
